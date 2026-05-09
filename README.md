@@ -1,4 +1,4 @@
-# ElectroCart
+# GadgetoCart
 
 ElectroCart is a simple E-Commerce Shopping Cart project built using HTML, Bootstrap, and JavaScript.
 
